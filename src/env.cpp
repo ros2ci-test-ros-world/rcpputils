@@ -31,8 +31,12 @@
 
 #include "rcutils/env.h"
 #include "rcutils/error_handling.h"
+#include "rcutils/macros.h"
 
 #include "rcpputils/env.hpp"
+
+// Only to test CI: this builds only with the change in rcutils that adds the value.
+static_assert(RCUTILS_CI_TEST_VALUE == 42, "the change in rcutils is not in this workspace");
 
 namespace rcpputils
 {
